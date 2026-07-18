@@ -2,7 +2,7 @@
 title: EcoFlow AI Smart Stadium
 emoji: 🌿
 colorFrom: green
-colorTo: cyan
+colorTo: blue
 sdk: docker
 app_port: 7860
 pinned: false
